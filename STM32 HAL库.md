@@ -17,10 +17,6 @@
   - 点击查看可参考使用的套件：[开发套件包](https://item.taobao.com/item.htm?id=729950432587&amp;mi_id=0000LEe9AhFXfR5NZ3BqJqf9HtXLvGuWIsCuAVrPlWbTYqQ&amp;spm=a21xtw.29178619.0.0&amp;xxc=shop)
 
   - 本教程同时也参考了**[keysking的STM32教程](https://space.bilibili.com/6100925/upload/video)**，在上述教程的基础上，并基于实验中遇到的问题，附加了一些**补丁**
-- **欢迎反馈：**
-
-  **2025011675@student.cup.edu.cn**
-
 ---
 
 ## 1.2 引脚分布
