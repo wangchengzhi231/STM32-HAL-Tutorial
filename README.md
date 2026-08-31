@@ -8,11 +8,12 @@
 建议使用 SiYuan 打开 .md 文件阅读本教程
 ```
 main/
-├── assets/            # 配套图片与数据手册
-├── STM32 HAL库.md     # 教程正文（Markdown）
-├── STM32_HAL.pdf      # 教程 PDF 版（连续长页排版）
-├── LICENSE            # 开源协议
-└── README.md          # 项目说明
+├── assets/                  # 配套图片与数据手册
+├── STM32 HAL库.md           # 教程正文（Markdown）
+├── STM32 HAL库.pdf          # 教程 PDF（思源导出版）
+├── STM32 HAL自然断点.pdf    # 教程 PDF（连续长页自然断点版）
+├── LICENSE                  # 开源协议
+└── README.md                # 项目说明
 ```
 
 ## 适用对象
